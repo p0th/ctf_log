@@ -2,9 +2,9 @@
 
 ## 工具使用
 
-[FUFF](/Users/mac/Desktop/27 长城杯/fuff使用.md)
+[FUFF](./fuff使用.md)
 
-[dvcs-ripper](/Users/mac/Desktop/27 长城杯/dvcs-ripper 信息泄露恢复常用命令.md)
+[dvcs-ripper](./dvcs-ripper 信息泄露恢复常用命令.md)
 
 ## 小知识点
 
@@ -174,11 +174,11 @@ s1885207154a 0e509367213418206700842008763514
 
 ### 信息泄露
 
-[文件位置](/Users/mac/Desktop/27 长城杯/信息泄露.md)
+[文件位置](./信息泄露.md)
 
 ### 文件操作
 
-[文件上传](/Users/mac/Desktop/27 长城杯/文件上传.md)
+[文件上传](./文件上传.md)
 
-[文件包含](/Users/mac/Desktop/27 长城杯/文件包含.md)
+[文件包含](./文件包含.md)
 

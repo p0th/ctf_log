@@ -1,6 +1,6 @@
 # **dvcs-ripper 信息泄露恢复常用命令**
 
-[返回主文件](/Users/mac/Desktop/27 长城杯/web 知识点 log.md)
+[返回主文件](./web 知识点 log.md)
 
 在 CTF Web 题目中，dvcs-ripper 主要用于恢复 Web 服务器意外暴露的版本控制系统目录。日常使用时不需要记住所有参数，掌握不同版本控制系统的恢复命令和常见参数组合即可。
 
